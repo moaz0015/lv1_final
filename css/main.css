@@ -2,6 +2,8 @@
 
 html {
     font-family: "Open Sans", sans-serif;
+    /* For font sizes, I was at first trying to match the mockup by making it 12px, but it is not always going to match my screen, so I am now doing the base font size of 16. */
+    font-size: 16px;
 }
 button {
     font-size: 20px;
@@ -13,23 +15,19 @@ button {
 }
 
 h1 {
-    font-size: 50px;
+    font-size: 48px;
     font-weight: bold;
 }
 h2 {
-    font-size: 40px;
+    font-size: 35px;
     font-weight: bold;
 }
 h3 {
-    font-size: 30px;
+    font-size: 24px;
     font-weight: bold;
 }
 h4 {
-    font-size: 20px;
     font-weight: bold;
-}
-p {
-    font-size: 12px;
 }
 
 a {
@@ -72,7 +70,13 @@ nav ul li:nth-child(1) a {
 /* header */
 
 header {
+    background-image: url("../images/main-banner.jpg");
+    height:100vh;
+}
+header div{
     background-color: #22222280;
+    height:80vh;
+    margin:10vh;
 }
 header p, header h1 {
     color: white;
@@ -100,6 +104,17 @@ header a {
     background-color: #ffe6ac;
 }
 
+.services article {
+    margin:10px;
+}
+section {
+    margin:10px;
+}
+
+.team hr {
+    color: #c78c06;
+    margin:10px
+}
 /* contact us */
 
 table, th, td {
@@ -109,16 +124,12 @@ table, th, td {
 thead {
     background-color: #ffe6ac;
 }
-
 /* footer */
 
 footer {
+    padding: 20px 10px;
     background-color: #222;
 }
-footer p {
+footer p, footer a {
     color: #c78c06;
-}
-footer a {
-    color: inherit;
-    text-decoration: underline;
 }

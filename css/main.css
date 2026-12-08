@@ -1,3 +1,124 @@
+/* everything */
+
 html {
     font-family: "Open Sans", sans-serif;
+}
+button {
+    font-size: 20px;
+    border-style: none;
+    border-width: 1px;
+    border-color: #c78c06;
+    background-color: #222;
+    color: #c78c06;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+h3 {
+    font-size: 30px;
+    font-weight: bold;
+}
+h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+p {
+    font-size: 12px;
+}
+
+a {
+    text-decoration: none;
+    color:white;
+}
+/* navbar */
+
+nav{
+    background-color: #222;
+    padding: 10px; 
+}
+.logo {
+    padding: 20px 0;   
+}
+.search input {
+    height:2rem;
+}
+.search button {
+    height:2rem;
+    border-style: solid;
+    height:2rem;
+    width:2rem;
+}
+nav ul li a, nav form {
+    display:block;
+    padding:20px;
+    background-color: #222;
+    color: #c78c06;
+    text-align: center;
+}
+nav ul li:nth-child(1) a {
+    background-color: #c78c06;
+    color: #222;
+} 
+.logo {
+    background-color: #c78c06;
+}
+
+/* header */
+
+header {
+    background-color: #22222280;
+}
+header p, header h1 {
+    color: white;
+}
+header a {
+    padding: 20px;
+    background-color: #c78c06;
+    color:#222;
+}
+/* main or something */
+.services a {
+    padding: 20px;
+    background-color: #222;
+}
+
+.vision a {
+    padding: 20px;
+    background-color: #222222bf;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #c78c06;
+}
+
+.about, .services article, .team article {
+    background-color: #ffe6ac;
+}
+
+/* contact us */
+
+table, th, td {
+    border-style: solid;
+    border-width: 1px;
+}
+thead {
+    background-color: #ffe6ac;
+}
+
+/* footer */
+
+footer {
+    background-color: #222;
+}
+footer p {
+    color: #c78c06;
+}
+footer a {
+    color: inherit;
+    text-decoration: underline;
 }

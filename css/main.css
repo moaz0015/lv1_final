@@ -34,6 +34,10 @@ a {
     text-decoration: none;
     color:white;
 }
+
+p {
+    margin: 32px 0 32px 0;
+}
 /* navbar */
 
 nav{
@@ -74,9 +78,9 @@ header {
     height:100vh;
 }
 header div{
-    background-color: #22222280;
+    background-color: #222222bf;
     height:80vh;
-    margin:10vh;
+    align-content: center;
 }
 header p, header h1 {
     color: white;
@@ -105,15 +109,16 @@ header a {
 }
 
 .services article {
-    margin:10px;
+    margin: 10px;
+    padding: 10px 10px 30px 10px;
 }
 section {
-    margin:10px;
+    margin: 10px;
 }
 
 .team hr {
     color: #c78c06;
-    margin:10px
+    margin: 10px
 }
 /* contact us */
 

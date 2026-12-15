@@ -1,9 +1,9 @@
 /* everything */
-
 html {
     font-family: "Open Sans", sans-serif;
     /* For font sizes, I was at first trying to match the mockup by making it 12px, but it is not always going to match my screen, so I am now doing the base font size of 16. */
     font-size: 16px;
+    line-height: 1.5;
 }
 button {
     font-size: 20px;
@@ -21,13 +21,16 @@ h1 {
 h2 {
     font-size: 35px;
     font-weight: bold;
+    margin:20px 0;
 }
 h3 {
     font-size: 24px;
     font-weight: bold;
+    margin:15px 0;
 }
 h4 {
     font-weight: bold;
+    margin:10px 0;
 }
 
 a {
@@ -36,8 +39,14 @@ a {
 }
 
 p {
-    margin: 32px 0 32px 0;
+    /* I found margin and padding to be hard to figure out while making this website */
+    margin: 32px 0;
 }
+
+textarea {
+    resize: none;
+}
+
 /* navbar */
 
 nav{
@@ -47,8 +56,12 @@ nav{
 .logo {
     padding: 20px 0;   
 }
+.search {
+    display:flex
+}
 .search input {
     height:2rem;
+    flex-grow: 1;
 }
 .search button {
     height:2rem;
@@ -76,11 +89,14 @@ nav ul li:nth-child(1) a {
 header {
     background-image: url("../images/main-banner.jpg");
     height:100vh;
+    display: flex;
+    align-items: center;
 }
 header div{
     background-color: #222222bf;
     height:80vh;
     align-content: center;
+    padding: 10px
 }
 header p, header h1 {
     color: white;
@@ -90,10 +106,24 @@ header a {
     background-color: #c78c06;
     color:#222;
 }
-/* main or something */
+/* main */
+.about {
+    margin: 0 0 0 0;
+    padding: 10px;
+}
+
 .services a {
     padding: 20px;
     background-color: #222;
+}
+
+.vision {
+    color: white;
+    background-image: url("../images/vision.jpg");
+    background-position: center;
+    background-size:cover;
+    padding: 24px 20px 40px 20px;
+    margin: 0;
 }
 
 .vision a {
@@ -109,19 +139,41 @@ header a {
 }
 
 .services article {
-    margin: 10px;
-    padding: 10px 10px 30px 10px;
+    margin: 10px 0;
+    padding: 0 0 30px 0;
+}
+.services div {
+    padding: 10px
 }
 section {
     margin: 10px;
 }
 
+.team article div {
+    padding: 10px;
+}
+
+.team article {
+    margin: 10px 0;
+}
+
 .team hr {
     color: #c78c06;
-    margin: 10px
 }
-/* contact us */
 
+main img {
+    /* I at first wasn't sure how I could get the image to fit the whole block, but ended up figuring out that I could use width: 100% */
+    width: 100%; 
+}
+
+/* contact us */
+table, .contact article iframe, .contact input, .contact textarea {
+    width: 100%;
+}
+.contact input, .contact textarea {
+    margin: 10px 0;
+    box-sizing: border-box;
+}
 table, th, td {
     border-style: solid;
     border-width: 1px;
@@ -130,6 +182,7 @@ table, th, td {
 thead {
     background-color: #ffe6ac;
 }
+
 /* footer */
 
 footer {
@@ -138,4 +191,133 @@ footer {
 }
 footer p, footer a {
     color: #c78c06;
+    margin: 0;
+}   
+
+
+/********** desktop **********/
+
+
+@media screen and (min-width:720px) {
+    /* I was unfortunately too late to finish this so the desktop layout isn't perfect */
+    /* nav */
+    .logo {
+        background-color: #c78c0600;
+    }
+    nav {
+        display: grid;
+        grid-template-columns: 98px 1fr 30%;
+        align-items: center;
+        padding: 0 40px;
+    }
+    nav ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        align-items: center;
+        padding: 0 0 0 40px;
+    }
+    nav div, nav ul, nav form {
+        width: 25%;
+        /* makes the border and padding not count toward the width and height of the element */
+        box-sizing: border-box;
+
+    }
+    /* header */
+    header div {
+        margin: 0 40px;
+    }
+
+    /* main */
+    .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+    .about div {
+        padding: 10px;
+    }
+    .services {
+        /* I ended up using grids this way for some areas, as it seemed the easiest to do */
+        display: grid;
+        grid-template-areas:
+            "header header header header header header"
+            "digital digital digital marketing marketing marketing"
+            "video video web web print print";
+        .services h2 {
+            grid-area: header;
+            padding: 10px;
+        }
+        .digital {
+            grid-area: digital;
+            margin: 10px;
+        }
+        .marketing {
+            grid-area: marketing;
+            margin: 10px;
+        }
+        .video {
+            grid-area: video;
+            margin: 10px;
+        }
+        .web {
+            grid-area: web;
+            margin: 10px;
+        }
+        .print {
+            grid-area: print;
+            margin: 10px;
+        }
+        margin: 40px;
+    }
+    .services article div a {
+        width: 100%;
+    }
+
+    .team {
+        margin: 40px;
+    }
+    .team article {
+        margin: 0;
+    }
+    .team article div.teamimg {
+        padding: 0;
+    }
+    .bobtxt {
+        order: -1;
+    }
+    .john {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .bob {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    /* I am not entirely sure why there is a small gap between the john and bob areas */
+
+    /* contact us */
+    .contact {
+        display: grid;
+        grid-template-areas:
+            "header header"
+            "message location"
+            "hours hours";
+        .contact h2 {
+            grid-area: header;
+            padding: 10px;
+        }
+        .sendmsg {
+            grid-area: message;
+            padding: 10px;
+        }
+        .hours {
+            grid-area: hours;
+            padding: 10px;
+        }
+        .location {
+            grid-area: location;
+            padding: 10px;
+        }
+        margin: 40px;
+    }
 }

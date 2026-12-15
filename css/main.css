@@ -3,7 +3,6 @@ html {
     font-family: "Open Sans", sans-serif;
     /* For font sizes, I was at first trying to match the mockup by making it 12px, but it is not always going to match my screen, so I am now doing the base font size of 16. */
     font-size: 16px;
-    line-height: 1.5;
 }
 button {
     font-size: 20px;
@@ -40,7 +39,8 @@ a {
 
 p {
     /* I found margin and padding hard to figure out while making this website, it can easily get messy! */
-    margin: 32px 0;
+    margin: 20px 0;
+    line-height: 1.5;
 }
 
 textarea {
@@ -125,12 +125,14 @@ header a {
     background-image: url("../images/vision.jpg");
     background-position: center;
     background-size:cover;
-    padding: 24px 20px 40px 20px;
+    padding: 20px;
     margin: 0;
 }
 
 .vision a {
     padding: 20px;
+    display:block;
+    width: fit-content;
     background-color: #222222bf;
     border-style: solid;
     border-width: 1px;

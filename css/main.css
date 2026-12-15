@@ -142,7 +142,7 @@ header a {
 }
 
 .services article {
-    margin: 10px 0;
+    margin: 10px;
 }
 .services div {
     padding: 10px
@@ -156,7 +156,7 @@ section {
 }
 
 .team article {
-    margin: 10px 0;
+    margin: 10px;
 }
 
 .team hr {
@@ -202,7 +202,7 @@ footer p, footer a {
 
 @media screen and (min-width:720px) {
     /* nav */
-    /* It doesn't look perfect, I tried to use flexbox, but couldn't get it to look good */
+    /* It doesn't look perfect, I tried to use flexbox, but couldn't get it to look good. I've also tried inline-block and couldn't get it to work */
     .logo {
         background-color: #c78c0600;
     }
@@ -247,31 +247,31 @@ footer p, footer a {
             "digital digital digital marketing marketing marketing"
             "video video web web print print";
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-        .services h2 {
-            grid-area: header;
-            padding: 10px;
-        }
-        .digital {
-            grid-area: digital;
-            margin: 10px;
-        }
-        .marketing {
-            grid-area: marketing;
-            margin: 10px;
-        }
-        .video {
-            grid-area: video;
-            margin: 10px;
-        }
-        .web {
-            grid-area: web;
-            margin: 10px;
-        }
-        .print {
-            grid-area: print;
-            margin: 10px;
-        }
         margin: 50px;
+    }
+    .services h2 {
+        grid-area: header;
+        margin: 10px;
+    }
+    .digital {
+        grid-area: digital;
+        margin: 10px;
+    }
+    .marketing {
+        grid-area: marketing;
+        margin: 10px;
+    }
+    .video {
+        grid-area: video;
+        margin: 10px;
+    }
+    .web {
+        grid-area: web;
+        margin: 10px;
+    }
+    .print {
+        grid-area: print;
+        margin: 10px;
     }
     .services article div a {
         box-sizing: border-box;
@@ -312,24 +312,22 @@ footer p, footer a {
             "header header"
             "message location"
             "hours hours";
-        .contact h2 {
-            grid-area: header;
-            padding: 10px;
-        }
-        .sendmsg {
-            grid-area: message;
-            padding: 10px 10px 10px 0;
-        }
-        .hours {
-            grid-area: hours;
-            padding: 10px 0;
-        }
-        .location {
-            grid-area: location;
-            padding: 10px 0 10px 10px;
-        }
-        
         margin: 60px;
+    }
+    .contact h2 {
+        grid-area: header;
+    }
+    .sendmsg {
+        grid-area: message;
+        margin: 10px 10px 10px 0;
+    }
+    .hours {
+        grid-area: hours;
+        margin: 10px 0;
+    }
+    .location {
+        grid-area: location;
+        margin: 10px 0 10px 10px;
     }
     /* footer */
     footer {

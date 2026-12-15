@@ -39,7 +39,7 @@ a {
 }
 
 p {
-    /* I found margin and padding to be hard to figure out while making this website */
+    /* I found margin and padding hard to figure out while making this website, it can easily get messy! */
     margin: 32px 0;
 }
 
@@ -109,10 +109,13 @@ header a {
 /* main */
 .about {
     margin: 0 0 0 0;
-    padding: 10px;
+    padding: 10px
 }
 
 .services a {
+    display: block;
+    /* The buttons don't fill the whole thing in the mobile mockup! */
+    width:fit-content;
     padding: 20px;
     background-color: #222;
 }
@@ -140,7 +143,6 @@ header a {
 
 .services article {
     margin: 10px 0;
-    padding: 0 0 30px 0;
 }
 .services div {
     padding: 10px
@@ -199,8 +201,8 @@ footer p, footer a {
 
 
 @media screen and (min-width:720px) {
-    /* I was unfortunately too late to finish this so the desktop layout isn't perfect */
     /* nav */
+    /* It doesn't look perfect, I tried to use flexbox, but couldn't get it to look good */
     .logo {
         background-color: #c78c0600;
     }
@@ -208,13 +210,13 @@ footer p, footer a {
         display: grid;
         grid-template-columns: 98px 1fr 30%;
         align-items: center;
-        padding: 0 40px;
+        padding: 0 60px;
     }
     nav ul {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
         align-items: center;
-        padding: 0 0 0 40px;
+        padding: 0 0 0 60px;
     }
     nav div, nav ul, nav form {
         width: 25%;
@@ -224,7 +226,7 @@ footer p, footer a {
     }
     /* header */
     header div {
-        margin: 0 40px;
+        margin: 0 60px;
     }
 
     /* main */
@@ -232,9 +234,10 @@ footer p, footer a {
         display: grid;
         grid-template-columns: 1fr 1fr;
         align-items: center;
+    padding: 0px
     }
     .about div {
-        padding: 10px;
+        padding: 10px 60px;
     }
     .services {
         /* I ended up using grids this way for some areas, as it seemed the easiest to do */
@@ -243,6 +246,7 @@ footer p, footer a {
             "header header header header header header"
             "digital digital digital marketing marketing marketing"
             "video video web web print print";
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
         .services h2 {
             grid-area: header;
             padding: 10px;
@@ -267,14 +271,20 @@ footer p, footer a {
             grid-area: print;
             margin: 10px;
         }
-        margin: 40px;
+        margin: 50px;
     }
     .services article div a {
+        box-sizing: border-box;
+        text-align: center;
         width: 100%;
     }
 
+    .vision {
+        padding: 60px;
+    }
+
     .team {
-        margin: 40px;
+        margin: 60px;
     }
     .team article {
         margin: 0;
@@ -308,16 +318,21 @@ footer p, footer a {
         }
         .sendmsg {
             grid-area: message;
-            padding: 10px;
+            padding: 10px 10px 10px 0;
         }
         .hours {
             grid-area: hours;
-            padding: 10px;
+            padding: 10px 0;
         }
         .location {
             grid-area: location;
-            padding: 10px;
+            padding: 10px 0 10px 10px;
         }
-        margin: 40px;
+        
+        margin: 60px;
+    }
+    /* footer */
+    footer {
+        padding: 60px;
     }
 }

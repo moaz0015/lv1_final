@@ -4,6 +4,7 @@ html {
     /* For font sizes, I was at first trying to match the mockup by making it 12px, but it is not always going to match my screen, so I am now doing the base font size of 16. */
     font-size: 16px;
 }
+
 button {
     font-size: 20px;
     border-style: none;
@@ -17,16 +18,19 @@ h1 {
     font-size: 48px;
     font-weight: bold;
 }
+
 h2 {
     font-size: 35px;
     font-weight: bold;
     margin:20px 0;
 }
+
 h3 {
     font-size: 24px;
     font-weight: bold;
     margin:15px 0;
 }
+
 h4 {
     font-weight: bold;
     margin:10px 0;
@@ -53,33 +57,40 @@ nav{
     background-color: #222;
     padding: 10px; 
 }
+
 .logo {
     padding: 20px 0;   
 }
+
 .search {
     display:flex
 }
+
 .search input {
     height:2rem;
     flex-grow: 1;
 }
+
 .search button {
     height:2rem;
     border-style: solid;
     height:2rem;
     width:2rem;
 }
+
 nav ul li a, nav form {
-    display:block;
-    padding:20px;
+    display: block;
+    padding: 20px;
     background-color: #222;
     color: #c78c06;
     text-align: center;
 }
+
 nav ul li:nth-child(1) a {
     background-color: #c78c06;
     color: #222;
 } 
+
 .logo {
     background-color: #c78c06;
 }
@@ -92,21 +103,28 @@ header {
     display: flex;
     align-items: center;
 }
+
 header div{
     background-color: #222222bf;
     height:80vh;
     align-content: center;
     padding: 10px
 }
+
 header p, header h1 {
     color: white;
 }
+
 header a {
+    display:block;
+    width:  fit-content;
     padding: 20px;
     background-color: #c78c06;
     color:#222;
 }
+
 /* main */
+
 .about {
     margin: 0 0 0 0;
     padding: 10px
@@ -146,9 +164,11 @@ header a {
 .services article {
     margin: 10px;
 }
+
 .services div {
     padding: 10px
 }
+
 section {
     margin: 10px;
 }
@@ -171,18 +191,22 @@ main img {
 }
 
 /* contact us */
+
 table, .contact article iframe, .contact input, .contact textarea {
     width: 100%;
 }
+
 .contact input, .contact textarea {
     margin: 10px 0;
     box-sizing: border-box;
 }
+
 table, th, td {
     border-style: solid;
     border-width: 1px;
     padding: 10px;
 }
+
 thead {
     background-color: #ffe6ac;
 }
@@ -193,6 +217,7 @@ footer {
     padding: 20px 10px;
     background-color: #222;
 }
+
 footer p, footer a {
     color: #c78c06;
     margin: 0;
@@ -205,42 +230,51 @@ footer p, footer a {
 @media screen and (min-width:720px) {
     /* nav */
     /* It doesn't look perfect, I tried to use flexbox, but couldn't get it to look good. I've also tried inline-block and couldn't get it to work */
+
     .logo {
         background-color: #c78c0600;
     }
+
     nav {
         display: grid;
         grid-template-columns: 98px 1fr 30%;
         align-items: center;
         padding: 0 60px;
     }
+
     nav ul {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
         align-items: center;
         padding: 0 0 0 60px;
     }
+
     nav div, nav ul, nav form {
         width: 25%;
         /* makes the border and padding not count toward the width and height of the element */
         box-sizing: border-box;
 
     }
+
     /* header */
+
     header div {
         margin: 0 60px;
     }
 
     /* main */
+
     .about {
         display: grid;
         grid-template-columns: 1fr 1fr;
         align-items: center;
     padding: 0px
     }
+
     .about div {
         padding: 10px 60px;
     }
+
     .services {
         /* I ended up using grids this way for some areas, as it seemed the easiest to do */
         display: grid;
@@ -251,30 +285,37 @@ footer p, footer a {
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
         margin: 50px;
     }
+
     .services h2 {
         grid-area: header;
         margin: 10px;
     }
+
     .digital {
         grid-area: digital;
         margin: 10px;
     }
+
     .marketing {
         grid-area: marketing;
         margin: 10px;
     }
+
     .video {
         grid-area: video;
         margin: 10px;
     }
+
     .web {
         grid-area: web;
         margin: 10px;
     }
+
     .print {
         grid-area: print;
         margin: 10px;
     }
+
     .services article div a {
         box-sizing: border-box;
         text-align: center;
@@ -288,19 +329,24 @@ footer p, footer a {
     .team {
         margin: 60px;
     }
+
     .team article {
         margin: 0;
     }
+
     .team article div.teamimg {
         padding: 0;
     }
+
     .bobtxt {
         order: -1;
     }
+    
     .john {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
+
     .bob {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -308,6 +354,7 @@ footer p, footer a {
     /* I am not entirely sure why there is a small gap between the john and bob areas */
 
     /* contact us */
+
     .contact {
         display: grid;
         grid-template-areas:
@@ -316,22 +363,28 @@ footer p, footer a {
             "hours hours";
         margin: 60px;
     }
+
     .contact h2 {
         grid-area: header;
     }
+
     .sendmsg {
         grid-area: message;
         margin: 10px 10px 10px 0;
     }
+
     .hours {
         grid-area: hours;
         margin: 10px 0;
     }
+
     .location {
         grid-area: location;
         margin: 10px 0 10px 10px;
     }
+    
     /* footer */
+    
     footer {
         padding: 60px;
     }

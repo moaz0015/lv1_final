@@ -22,23 +22,23 @@ h1 {
 h2 {
     font-size: 35px;
     font-weight: bold;
-    margin:20px 0;
+    margin: 20px 0;
 }
 
 h3 {
     font-size: 24px;
     font-weight: bold;
-    margin:15px 0;
+    margin: 15px 0;
 }
 
 h4 {
     font-weight: bold;
-    margin:10px 0;
+    margin: 10px 0;
 }
 
 a {
     text-decoration: none;
-    color:white;
+    color: white;
 }
 
 p {
@@ -63,19 +63,19 @@ nav{
 }
 
 .search {
-    display:flex
+    display: flex
 }
 
 .search input {
-    height:2rem;
+    height: 2rem;
     flex-grow: 1;
 }
 
 .search button {
-    height:2rem;
+    height: 2rem;
     border-style: solid;
-    height:2rem;
-    width:2rem;
+    height: 2rem;
+    width: 2rem;
 }
 
 nav ul li a, nav form {
@@ -99,14 +99,14 @@ nav ul li:nth-child(1) a {
 
 header {
     background-image: url("../images/main-banner.jpg");
-    height:100vh;
+    height: 100vh;
     display: flex;
     align-items: center;
 }
 
 header div{
     background-color: #222222bf;
-    height:80vh;
+    height: 80vh;
     align-content: center;
     padding: 10px
 }
@@ -116,11 +116,11 @@ header p, header h1 {
 }
 
 header a {
-    display:block;
-    width:  fit-content;
+    display: block;
+    width: fit-content;
     padding: 20px;
     background-color: #c78c06;
-    color:#222;
+    color: #222;
 }
 
 /* main */
@@ -133,7 +133,7 @@ header a {
 .services a {
     display: block;
     /* The buttons don't fill the whole thing in the mobile mockup! */
-    width:fit-content;
+    width: fit-content;
     padding: 20px;
     background-color: #222;
 }
@@ -142,14 +142,14 @@ header a {
     color: white;
     background-image: url("../images/vision.jpg");
     background-position: center;
-    background-size:cover;
+    background-size: cover;
     padding: 20px;
     margin: 0;
 }
 
 .vision a {
     padding: 20px;
-    display:block;
+    display: block;
     width: fit-content;
     background-color: #222222bf;
     border-style: solid;
@@ -268,7 +268,7 @@ footer p, footer a {
         display: grid;
         grid-template-columns: 1fr 1fr;
         align-items: center;
-    padding: 0px
+        padding: 0px
     }
 
     .about div {
